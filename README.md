@@ -17,3 +17,5 @@ Physique : chapitre 0 (outils maths), les antennes, cahier de vacances (3 novemb
 Maths : évaluation 1 de probabilités (antivirus et malware) corrigée + 5 questions de quiz (8 novembre 2026).
 
 Maths : chapitre 3 « Les lois de probabilité » (Bernoulli, binomiale, Poisson, loi normale, approximations), 29 novembre 2026.
+
+CGE : les 6 philosophes (Descartes, Platon, Rousseau, Hume, Kant, Constant), fiches, quiz et aide à la dissertation, 29 novembre 2026.
