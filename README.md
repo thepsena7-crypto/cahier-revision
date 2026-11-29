@@ -15,3 +15,5 @@ Seulement la 2e année (1re année retirée, 3 novembre 2026).
 Physique : chapitre 0 (outils maths), les antennes, cahier de vacances (3 novembre 2026).
 
 Maths : évaluation 1 de probabilités (antivirus et malware) corrigée + 5 questions de quiz (8 novembre 2026).
+
+Maths : chapitre 3 « Les lois de probabilité » (Bernoulli, binomiale, Poisson, loi normale, approximations), 29 novembre 2026.
